@@ -2,7 +2,7 @@
 
 **Give Smart Assistant a goal, not steps. It builds the plan, you approve once, and it flags problems before your client does.**
 
-[Product brief](public/brief.html) · [Build spec](smart-assistant-prototype-spec-v2.md)
+[Build spec](smart-assistant-prototype-spec-v2.md) · Product brief: open `public/brief.html` in a browser, or go to `/brief` on the deployed site
 
 ![Smart Assistant home screen](docs/screenshots/home.png)
 

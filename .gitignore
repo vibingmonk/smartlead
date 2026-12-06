@@ -7,3 +7,5 @@ dist
 *.png
 # Assignment PDF stays local
 *.pdf
+# README screenshots are tracked
+!docs/screenshots/*.png
