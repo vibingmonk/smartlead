@@ -2,7 +2,7 @@
 
 **Give Smart Assistant a goal, not steps. It builds the plan, you approve once, and it flags problems before your client does.**
 
-[Build spec](smart-assistant-prototype-spec-v2.md) · Product brief: open `public/brief.html` in a browser, or go to `/brief` on the deployed site
+**[Live demo](https://smartleadmockup.netlify.app)** · [Product brief](https://smartleadmockup.netlify.app/brief) · [Build spec](smart-assistant-prototype-spec-v2.md)
 
 ![Smart Assistant home screen](docs/screenshots/home.png)
 
