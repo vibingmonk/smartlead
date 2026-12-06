@@ -6,7 +6,7 @@
 
 ![Smart Assistant home screen](docs/screenshots/home.png)
 
-> An independent concept prototype for a SmartLead PM assignment. It is not affiliated with or endorsed by SmartLead. All clients, leads and numbers are fictional, and every response is scripted.
+> An independent concept prototype. It is not affiliated with or endorsed by SmartLead. All clients, leads and numbers are fictional, and every response is scripted.
 
 ## The idea
 

@@ -5,7 +5,7 @@ dist
 # Reference screenshots of the real product stay local
 *.tiff
 *.png
-# Assignment PDF stays local
+# PDFs stay local
 *.pdf
 # README screenshots are tracked
 !docs/screenshots/*.png

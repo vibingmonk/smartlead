@@ -1,6 +1,6 @@
 # Smart Assistant prototype spec (v2): goal-based, semi-autonomous
 
-> **Purpose:** a clickable, mid-fidelity prototype for a SmartLead PM interview pitch. It shows **only the future version** of Smart Assistant (SA), with no "today vs. proposed" comparison.
+> **Purpose:** a clickable, mid-fidelity prototype of a product concept for SmartLead. It shows **only the future version** of Smart Assistant (SA), with no "today vs. proposed" comparison.
 >
 > **The one idea it must land in under 3 minutes:** you give SA an outcome, it builds the whole plan in front of you by orchestrating SmartLead's agents, and you approve once. After launch it watches everything and brings you fixes to approve. SA is semi-autonomous: it drafts and prepares automatically, and **you approve anything that sends or spends.**
 >
